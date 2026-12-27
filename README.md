@@ -22,6 +22,12 @@ Works with your existing **ChatGPT**, **Gemini**, **OpenRouter**, or local **Oll
 
 ---
 
+## Dashboard
+
+<p align="center">
+  <img src="assets/dashboard.png" alt="rdive dashboard screenshot" width="820" />
+</p>
+
 ## Why rdive?
 
 `rdive` is a tuned, rebranded fork of [Jiwa](https://github.com/AryaBandhu/jiwa) (originally based on **Opensky**), focused on fixing real-world Windows reliability issues so tasks actually finish fast without constant stops:
