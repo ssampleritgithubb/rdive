@@ -14,6 +14,10 @@ Works with your existing **ChatGPT**, **Gemini**, **OpenRouter**, or local **Oll
 
 ### [⬇️ Download rdive v1.0.0 (Windows Portable)](https://github.com/ssampleritgithubb/rdive/releases/tag/v1.0.0)
 
+<br />
+
+<img src="assets/demo.gif" alt="rdive animated demo" width="820" />
+
 </div>
 
 ---
