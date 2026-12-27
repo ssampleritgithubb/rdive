@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+*.log
+*.bak
+*.enc
+*.env
+.env*
+preferences.json
+app-update.yml.disabled
+.DS_Store
+Thumbs.db

@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <title>RR Overlay</title>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'"
+    />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="label.css" />
+    <style>
+      .mark.pointer {
+        animation: none;
+        position: absolute;
+        filter: drop-shadow(0 2px 6px rgba(24, 230, 47, 0.55));
+        pointer-events: none;
+      }
+      .mark.pulse {
+        position: absolute;
+        box-sizing: border-box;
+        border: 2.5px solid #18e62f;
+        background: rgba(24, 230, 47, 0.16);
+        box-shadow:
+          0 0 0 2px rgba(255, 255, 255, 0.75),
+          0 0 16px rgba(24, 230, 47, 0.55);
+        border-radius: 50%;
+      }
+      .mark.pulse-outer {
+        position: absolute;
+        box-sizing: border-box;
+        border: 1.5px solid rgba(24, 230, 47, 0.5);
+        background: transparent;
+        border-radius: 50%;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <script src="label.js"></script>
+    <script src="overlay.js"></script>
+  </body>
+</html>
