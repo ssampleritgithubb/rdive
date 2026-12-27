@@ -1,4 +1,4 @@
-# RR Desktop
+# rdive
 
 A customized, rebranded fork of [Jiwa](https://github.com/AryaBandhu/jiwa) (originally based on Opensky) — a fast, hands-free AI desktop copilot for Windows.
 
